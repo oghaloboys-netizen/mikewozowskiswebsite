@@ -1,0 +1,204 @@
+/* Reset browser defaults */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(180deg, #f0f0f0, #dfe6e9);
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #2d3436;
+    color: white;
+    padding: 20px;
+    text-align: center; /* FIXED typo: was text-allign */
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+/* Navigation links */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #74b9ff;
+    transition: color 0.3s;
+}
+
+/* Hero section */
+.hero {
+    text-align: center; /* FIXED typo: was text-allign */
+    padding: 100px 20px;
+    background: #74b9ff;
+    color: white;
+    border-radius: 0 0 40px 40px;
+}
+
+.hero h2 {
+    font-size: 2.5em;
+    margin-bottom: 15px;
+}
+
+.hero button {
+    background-color: white;
+    color: #0984e3;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.hero button:hover {
+    background-color: #dfe6e9;
+    transform: scale(1.1);
+}
+
+/* Footer */
+footer {
+    text-align: center; /* FIXED typo: was text-allign */
+    padding: 15px;
+    background-color: #2d3436; /* FIXED typo: was #2d3426 */
+    color: white;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+/* About section */
+.about {
+    text-allign: center;
+    padding: 80px 20px;
+    background-color: #f5f6fa;
+    color: #2d3436;
+}
+
+.about .profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin: 20px;
+}
+
+/* Projects section */
+.project {
+    background-color: #dfe6e9;
+    text-allign: center;
+    padding: 80px 20px;
+}
+
+.project-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.project {
+    background: white;
+    color: #2d3436;
+    padding: 20px;
+    border-radius: 15px;
+width: 250px;
+box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+transition: transform 0.3s ease;
+
+}
+
+/* contact section*/
+.contact {
+    background-color: #74b9ff;
+    color: white;
+    text-allign: center;
+    padding: 80px 20px;
+
+}
+
+.contact form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: auto;
+}
+
+.contact input,
+.contact textarea {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+.contact button {
+    background-color: white;
+    color: #0984e3;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+
+}
+.contact button:hover {
+    background-color: #dfe6e9;
+}#backToTop {
+  position: fixed;
+  bottom: 40px;
+  right: 40px;
+  background-color: #0984e3;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  padding: 10px 15px;
+  font-size: 20px;
+  cursor: pointer;
+  display: none;
+  transition: 0.3s;
+}
+
+#backToTop:hover {
+  background-color: #74b9ff;
+}
+#themeToggle {
+  margin-left: 10px;
+  background: none;
+  border: 2px solid white;
+  border-radius: 10px;
+  color: white;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+body.dark {
+  background: #2d3436;
+  color: white;
+}
+
+body.dark header,
+body.dark footer {
+  background: #1e272e;
+}
+#clock {
+  text-align: center;
+  background-color: #2d3436;
+  color: white;
+  padding: 10px;
+  font-size: 1.2em;
+}
+
+/* Smooth scroll padding fix (optional) */
+html {
+  scroll-behavior: smooth;
+}
